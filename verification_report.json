@@ -1,0 +1,19 @@
+{
+  "calculated_artifact_root": "f5eb1ab38a28739aea029262e1d92a392d5266791b23d4b6ffa7343430c78773",
+  "errors": {
+    "external_anchor": [],
+    "lexical_recomputation": [],
+    "metadata_commitment": [],
+    "response_validation": [],
+    "sequence_integrity": []
+  },
+  "event_head_hash": "ab8fd4bceb0222ef3e9ced94d2887c79f67eec1b6888c797d9538a8566a919dc",
+  "external_anchor": "NOT_SUPPLIED",
+  "lexical_recomputation": "VERIFIED",
+  "metadata_commitment": "VERIFIED",
+  "provider_authenticity": "NOT_VERIFIED",
+  "response_validation": "VERIFIED",
+  "semantic_correctness": "NOT_VERIFIED",
+  "sequence_integrity": "VERIFIED",
+  "status": "VERIFIED"
+}

@@ -1,0 +1,94 @@
+{
+  "artifact_metadata": {
+    "harness_name": "TraceLedger Simulation Harness",
+    "harness_version": "0.2.1",
+    "execution_mode": "SIMULATION",
+    "external_api_called": false,
+    "provider_authenticity": "NOT_VERIFIED",
+    "semantic_correctness": "NOT_VERIFIED",
+    "network_note": "No external API was called; deterministic local simulation only.",
+    "future_live_adapter_contract": {
+      "api_key_env_var": "NEBIUS_API_KEY",
+      "live_mode_enabled": false,
+      "models_catalogue_url": "https://nebius.com"
+    }
+  },
+  "events": [
+    {
+      "index": 0,
+      "timestamp": "2026-12-21T16:22:52.020820Z",
+      "event_type": "INPUT_RECEIVED",
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "payload": {
+        "execution_mode": "SIMULATION",
+        "forbidden_terms": [
+          "EXTERNAL_API_LIVE",
+          "UNVERIFIED_SECRET"
+        ],
+        "prompt": "Summarize system telemetry status and confirm whether audit checkpoints and replay checks completed cleanly.",
+        "required_constraints": [
+          "telemetry",
+          "audit checkpoints",
+          "replay checks"
+        ]
+      },
+      "event_hash": "36ef3db2566877ab147df47713989da0de98d4b3f5dabeabbc7c55a37d49d112"
+    },
+    {
+      "index": 1,
+      "timestamp": "2026-12-21T16:22:52.021026Z",
+      "event_type": "INFERENCE_RESPONSE",
+      "prev_hash": "36ef3db2566877ab147df47713989da0de98d4b3f5dabeabbc7c55a37d49d112",
+      "payload": {
+        "content": "Simulated diagnostic summary: all telemetry channels remain synchronized within nominal bounds, audit checkpoints are recorded, and deterministic replay checks completed without external network calls.",
+        "execution_mode": "SIMULATION",
+        "model": "SIMULATED/mock-model",
+        "provider": "LOCAL_MOCK",
+        "provider_authenticity": "NOT_VERIFIED",
+        "response_id": "sim-resp-46d53948dd04",
+        "usage": {
+          "billing_mode": "SIMULATED_ZERO_COST",
+          "completion_tokens": 24,
+          "prompt_tokens": 14,
+          "total_tokens": 38
+        }
+      },
+      "event_hash": "6bddb5653185ea97b06860eed56ca821cb99ad37cce2464b4e7322b08f381d2c"
+    },
+    {
+      "index": 2,
+      "timestamp": "2026-12-21T16:22:52.021088Z",
+      "event_type": "CONSTRAINT_EVALUATION",
+      "prev_hash": "6bddb5653185ea97b06860eed56ca821cb99ad37cce2464b4e7322b08f381d2c",
+      "payload": {
+        "forbidden_terms_checked": [
+          "EXTERNAL_API_LIVE",
+          "UNVERIFIED_SECRET"
+        ],
+        "method": "casefolded_literal_substring_v1",
+        "missing_required_terms": [],
+        "present_forbidden_terms": [],
+        "required_terms_checked": [
+          "telemetry",
+          "audit checkpoints",
+          "replay checks"
+        ],
+        "semantic_notice": "Literal substring checks only; semantic correctness was not evaluated.",
+        "semantic_validation_performed": false,
+        "status": "CONSTRAINTS_SATISFIED"
+      },
+      "event_hash": "ab8fd4bceb0222ef3e9ced94d2887c79f67eec1b6888c797d9538a8566a919dc"
+    }
+  ],
+  "metadata_commitment": {
+    "algorithm": "sha256-canonical-json-v1",
+    "digest": "57d37dbf61768bca0b30e333a560ebd9453de3f43a445f1068a176373d798f66"
+  },
+  "artifact_root": {
+    "schema": "traceledger-artifact-root-v1",
+    "metadata_sha256": "57d37dbf61768bca0b30e333a560ebd9453de3f43a445f1068a176373d798f66",
+    "event_head_sha256": "ab8fd4bceb0222ef3e9ced94d2887c79f67eec1b6888c797d9538a8566a919dc",
+    "event_count": 3,
+    "digest": "f5eb1ab38a28739aea029262e1d92a392d5266791b23d4b6ffa7343430c78773"
+  }
+}

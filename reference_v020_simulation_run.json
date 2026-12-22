@@ -1,0 +1,63 @@
+{
+  "artifact_metadata": {
+    "execution_mode": "SIMULATION",
+    "external_api_called": false,
+    "future_live_adapter_contract": {
+      "api_key_env_var": "NEBIUS_API_KEY",
+      "live_mode_enabled": false,
+      "models_catalogue_url": "https://nebius.com"
+    },
+    "harness_name": "TraceLedger Simulation Harness",
+    "harness_version": "0.2.0",
+    "network_note": "No external API was called; deterministic local simulation only.",
+    "provider_authenticity": "NOT_VERIFIED",
+    "semantic_correctness": "NOT_VERIFIED"
+  },
+  "events": [
+    {
+      "event_hash": "e77f4bb0eb724bb1e456a1fb457f7d5a8195b4eb39b16544698a41b96efbfe52",
+      "event_type": "INPUT_RECEIVED",
+      "index": 0,
+      "payload": {
+        "execution_mode": "SIMULATION",
+        "forbidden_terms": ["EXTERNAL_API_LIVE", "UNVERIFIED_SECRET"],
+        "prompt": "Summarize system telemetry status and confirm whether audit checkpoints and replay checks completed cleanly.",
+        "required_constraints": ["telemetry", "audit checkpoints", "replay checks"]
+      },
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "timestamp": "2026-12-21T16:12:15.049437Z"
+    },
+    {
+      "event_hash": "af31b130f122d3c9bf6dadde2404f748d2a0d42a752278942624deac8b99def9",
+      "event_type": "INFERENCE_RESPONSE",
+      "index": 1,
+      "payload": {
+        "content": "Simulated diagnostic summary: all telemetry channels remain synchronized within nominal bounds, audit checkpoints are recorded, and deterministic replay checks completed without external network calls.",
+        "model": "SIMULATED/mock-model",
+        "provider": "LOCAL_MOCK",
+        "provider_authenticity": "NOT_VERIFIED",
+        "response_id": "sim-resp-46d53948dd04",
+        "usage": {"billing_mode": "SIMULATED_ZERO_COST", "completion_tokens": 24, "prompt_tokens": 14, "total_tokens": 38}
+      },
+      "prev_hash": "e77f4bb0eb724bb1e456a1fb457f7d5a8195b4eb39b16544698a41b96efbfe52",
+      "timestamp": "2026-12-21T16:12:15.049501Z"
+    },
+    {
+      "event_hash": "263d694f739196340b4a9173fe31c3cb8dec1227f1f0147f83a0e0a464ba807d",
+      "event_type": "CONSTRAINT_EVALUATION",
+      "index": 2,
+      "payload": {
+        "forbidden_terms_checked": ["EXTERNAL_API_LIVE", "UNVERIFIED_SECRET"],
+        "method": "literal_substring",
+        "missing_required_terms": [],
+        "present_forbidden_terms": [],
+        "required_terms_checked": ["telemetry", "audit checkpoints", "replay checks"],
+        "semantic_notice": "Semantic validation was not performed; literal substring check only.",
+        "semantic_validation_performed": false,
+        "status": "CONSTRAINTS_SATISFIED"
+      },
+      "prev_hash": "af31b130f122d3c9bf6dadde2404f748d2a0d42a752278942624deac8b99def9",
+      "timestamp": "2026-12-21T16:12:15.049505Z"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "traceledger"
+version = "0.2.1"
+description = "Provider-neutral, auditable event ledger and deterministic simulation harness"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "TraceLedger contributors"}]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+traceledger = "traceledger.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["traceledger*"]

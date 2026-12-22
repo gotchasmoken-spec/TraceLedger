@@ -1,0 +1,17 @@
+{
+  "coverage": {
+    "git_history": "NOT_A_GIT_REPOSITORY",
+    "git_skipped": [
+      {
+        "path": ".",
+        "reason": "no Git repository; historical scan unavailable"
+      }
+    ],
+    "working_tree_files_seen": 18,
+    "working_tree_skipped": []
+  },
+  "disclaimer": "Automated lexical screening only; not a complete security audit or cryptographic guarantee.",
+  "finding_count": 0,
+  "findings": [],
+  "status": "INCOMPLETE"
+}

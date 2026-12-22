@@ -1,0 +1,7 @@
+{
+  "status": "VERIFIED",
+  "event_count": 3,
+  "head_hash": "263d694f739196340b4a9173fe31c3cb8dec1227f1f0147f83a0e0a464ba807d",
+  "errors": [],
+  "metadata_scope": "v0.2.0 artifact_metadata was not covered by the original event chain."
+}
